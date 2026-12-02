@@ -1,0 +1,25 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Streamlit local secrets
+.streamlit/secrets.toml
+
+# Personal homework files and generated exports
+samples/
+*.pdf
+*.zip
+!docs/**/*.pdf
+
+# Editors / OS
+.DS_Store
+.vscode/
+.idea/
+
+# Local Claude settings
+.claude/settings.local.json

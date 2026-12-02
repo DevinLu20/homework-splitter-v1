@@ -1,10 +1,10 @@
 # homework-splitter
 
-Splits completed homework PDFs (or photos of pages) into one file per question, ready to upload to Gradescope.
+Splits completed homework PDFs (or photos of pages) into one file per question for easy uploads to sites like Gradescope.
 
 ## How it works
 
-1. Upload a PDF, or several page photos (PNG/JPG/WEBP).
+1. Upload a PDF or several page photos (PNG/JPG/WEBP).
 2. The app finds where each question starts:
    - **Question numbers in the text**: lines at the left margin like `1.`, `2)`, `Problem 3`, `Question 4`. A numbered list *inside* a question is skipped because its numbers don't continue the sequence. You can also split sub-parts like `(a)`, `(b)`.
    - **Blank space between answers**: for scans and handwriting with no text layer, it cuts in the middle of tall blank bands.
@@ -15,9 +15,9 @@ Splits completed homework PDFs (or photos of pages) into one file per question, 
    - A ZIP of separate PDFs
    - A ZIP of PNG images
 
-## Run it
+## Run it from your terminal!
 
-Run these from inside the project folder. If you don't have the code yet, clone it first:
+ If you don't have the code yet, clone it first:
 
 ```bash
 git clone https://github.com/DevinLu20/homework-splitter.git

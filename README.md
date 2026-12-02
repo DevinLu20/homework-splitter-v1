@@ -17,6 +17,15 @@ Splits completed homework PDFs (or photos of pages) into one file per question, 
 
 ## Run it
 
+Run these from inside the project folder. If you don't have the code yet, clone it first:
+
+```bash
+git clone https://github.com/DevinLu20/homework-splitter.git
+cd homework-splitter
+```
+
+If you already have it, `cd` into that folder instead, for example `cd ~/Desktop/github/homework-splitter`. Then:
+
 ```bash
 python3 -m venv .venv
 .venv/bin/pip install -r requirements.txt
